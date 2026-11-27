@@ -62,22 +62,6 @@ A community platform and client for the game Trove: a desktop launcher, in-game 
   </tr>
 </table>
 
-## Games
-
-| Game | Status |
-| --- | --- |
-| Trove | Available |
-| CS2 | In the works |
-
-## Repositories
-
-| Repository | What it holds |
-| --- | --- |
-| [pyrodisc-website](https://github.com/Pyrodisc/pyrodisc-website) | The websites: pyrodisc.one, the help center and the documentation |
-| [pyrodisc-loader](https://github.com/Pyrodisc/pyrodisc-loader) | Pyrodisc Nexus, the desktop launcher |
-| [pyrodisc-trove-x64](https://github.com/Pyrodisc/pyrodisc-trove-x64) | The Trove client and its Lua scripting API |
-| [pyrodisc-discord-bot](https://github.com/Pyrodisc/pyrodisc-discord-bot) | The Discord bot |
-
 ## Get started
 
 1. Create an account at [pyrodisc.one](https://www.pyrodisc.one).
